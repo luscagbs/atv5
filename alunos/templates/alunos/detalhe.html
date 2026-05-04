@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Detalhes do Aluno
+{% endblock %}
+
+{% block content %}
+<h2>Perfil do Aluno</h2>
+
+<p><strong>Nome:</strong> João Silva</p>
+<p><strong>Matrícula:</strong> 2023001</p>
+<p><strong>Curso:</strong> Sistemas de Informação</p>
+
+<br>
+
+<a href="{% url 'alunos:lista' %}">
+    <button>Voltar</button>
+</a>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Sistema Escolar{% endblock %}</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<header>
+    <div class="container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <img src="{% static 'img/li-color.jpg' %}" alt="Logo">
+            <span>Sistema Escolar</span>
+        </div>
+
+        <!-- MENU -->
+        <nav>
+            <ul>
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'alunos:lista' %}">Alunos</a></li>
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<footer>
+    <p>© 2026 - Sistema Escolar</p>
+</footer>
+
+</body>
+</html>
